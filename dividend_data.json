@@ -5,8 +5,8 @@
   "dividend_yield": null,
   "dividend_yield_date": null,
   "dividend_yield_percentile": 50,
-  "pb": 1.01,
-  "roe": 11.7,
+  "pb": 0.94,
+  "roe": 11.4,
   "bond_yield": 1.74,
   "spread": null,
   "etf_price": null,
@@ -22,5 +22,5 @@
   "trend_reason": "",
   "temp_history": [],
   "dividend_history": [],
-  "update_time": "2026-12-01 04:32"
+  "update_time": "2026-12-02 13:02"
 }
