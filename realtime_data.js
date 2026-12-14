@@ -1,1 +1,1 @@
-window.__RT = {"price": 4804.8, "change": -0.85, "pe": 15.43, "pePercentile": 8.5, "pricePercentile": 51.5, "temperature": 30, "temperatureRaw": 26, "live": false, "fresh": true, "delayed": false, "market": false, "ts": "2026-12-12 00:12:22"};
+window.__RT = {"price": 4820.1, "change": 0.32, "pe": 15.48, "pePercentile": 9.7, "pricePercentile": 52.2, "temperature": 30, "temperatureRaw": 27, "live": false, "fresh": true, "delayed": false, "market": false, "ts": "2026-12-14 23:24:40"};
