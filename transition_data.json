@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-15",
   "temperature": 52.7,
   "band": "温和区",
   "emoji": "🌤️",
@@ -32,27 +32,27 @@
       "name": "CPI同比",
       "score": 70,
       "label": "温和",
-      "value": 0.7,
-      "date": "2026-10",
+      "value": 0.6,
+      "date": "2026-11",
       "source": "国家统计局",
       "line": 1,
       "weight": 0.05,
       "auto": true,
       "stale": false,
-      "stale_days": 54
+      "stale_days": 30
     },
     "ppi": {
       "name": "PPI同比",
       "score": 100,
       "label": "扩张",
-      "value": 5.7,
-      "date": "2026-10",
+      "value": 5.3,
+      "date": "2026-11",
       "source": "国家统计局",
       "line": 1,
       "weight": 0.04,
       "auto": true,
       "stale": false,
-      "stale_days": 54
+      "stale_days": 30
     },
     "pmi": {
       "name": "制造业PMI",
@@ -65,7 +65,7 @@
       "weight": 0.05,
       "auto": true,
       "stale": false,
-      "stale_days": 23
+      "stale_days": 30
     },
     "pmi_nonmfg": {
       "name": "非制造业PMI",
@@ -78,20 +78,20 @@
       "weight": 0.03,
       "auto": true,
       "stale": false,
-      "stale_days": 23
+      "stale_days": 30
     },
     "retail_sales": {
       "name": "社零同比",
       "score": 40,
       "label": "疲弱",
-      "value": 0.4,
-      "date": "2026-10",
+      "value": 0.5,
+      "date": "2026-11",
       "source": "国家统计局",
       "line": 1,
       "weight": 0.05,
       "auto": true,
       "stale": false,
-      "stale_days": 54
+      "stale_days": 30
     },
     "electricity": {
       "name": "全社会用电量同比",
@@ -104,33 +104,33 @@
       "weight": 0.04,
       "auto": true,
       "stale": true,
-      "stale_days": 84
+      "stale_days": 91
     },
     "fixed_asset_investment": {
       "name": "固定资产投资累计同比",
       "score": 0,
       "label": "深度收缩",
-      "value": -10.8,
-      "date": "2026-10",
+      "value": -11.0,
+      "date": "2026-11",
       "source": "国家统计局",
       "line": 1,
       "weight": 0.04,
       "auto": true,
       "stale": false,
-      "stale_days": 54
+      "stale_days": 30
     },
     "unemployment": {
       "name": "城镇调查失业率",
       "score": 30,
       "label": "偏高",
       "value": 5.1,
-      "date": "2026-10",
+      "date": "2026-11",
       "source": "国家统计局",
       "line": 2,
       "weight": 0.07,
       "auto": true,
       "stale": false,
-      "stale_days": 54
+      "stale_days": 30
     },
     "consumer_confidence": {
       "name": "消费者信心指数",
@@ -142,8 +142,8 @@
       "line": 2,
       "weight": 0.04,
       "auto": true,
-      "stale": false,
-      "stale_days": 54
+      "stale": true,
+      "stale_days": 61
     },
     "disposable_income": {
       "name": "居民可支配收入累计同比",
@@ -156,33 +156,33 @@
       "weight": 0.04,
       "auto": true,
       "stale": false,
-      "stale_days": 342
+      "stale_days": 349
     },
     "m2": {
       "name": "M2同比",
       "score": 30,
       "label": "偏紧",
       "value": 7.1,
-      "date": "2026-10",
+      "date": "2026-11",
       "source": "中国人民银行",
       "line": 3,
       "weight": 0.05,
       "auto": true,
       "stale": false,
-      "stale_days": 54
+      "stale_days": 30
     },
     "m1": {
       "name": "M1同比",
       "score": 60,
       "label": "温和",
-      "value": 4.4,
-      "date": "2026-10",
+      "value": 4.2,
+      "date": "2026-11",
       "source": "中国人民银行",
       "line": 3,
       "weight": 0.03,
       "auto": true,
       "stale": false,
-      "stale_days": 54
+      "stale_days": 30
     },
     "rmb_loan": {
       "name": "人民币贷款余额同比",
@@ -195,7 +195,7 @@
       "weight": 0.05,
       "auto": false,
       "stale": true,
-      "stale_days": 115
+      "stale_days": 122
     },
     "social_financing": {
       "name": "社融增量同比",
@@ -208,7 +208,7 @@
       "weight": 0.06,
       "auto": false,
       "stale": true,
-      "stale_days": 237
+      "stale_days": 244
     },
     "bond_yield": {
       "name": "10年国债收益率",
@@ -221,7 +221,7 @@
       "weight": 0.02,
       "auto": false,
       "stale": true,
-      "stale_days": 71
+      "stale_days": 78
     },
     "lpr": {
       "name": "1年期LPR",
@@ -234,53 +234,53 @@
       "weight": 0.04,
       "auto": false,
       "stale": true,
-      "stale_days": 79
+      "stale_days": 86
     },
     "industrial_output": {
       "name": "工业增加值同比",
       "score": 40,
       "label": "偏弱",
-      "value": 4.8,
-      "date": "2026-10",
+      "value": 4.6,
+      "date": "2026-11",
       "source": "国家统计局",
       "line": 4,
       "weight": 0.06,
       "auto": true,
       "stale": false,
-      "stale_days": 54
+      "stale_days": 30
     },
     "export": {
       "name": "出口同比增速",
       "score": 100,
       "label": "强劲",
-      "value": 35.2,
-      "date": "2026-10",
+      "value": 30.2,
+      "date": "2026-11",
       "source": "海关总署",
       "line": 4,
       "weight": 0.05,
       "auto": true,
       "stale": false,
-      "stale_days": 54
+      "stale_days": 30
     },
     "import_yoy": {
       "name": "进口同比增速",
       "score": 85,
       "label": "偏热",
-      "value": 41.6,
-      "date": "2026-10",
+      "value": 41.8,
+      "date": "2026-11",
       "source": "海关总署",
       "line": 4,
       "weight": 0.04,
       "auto": true,
       "stale": false,
-      "stale_days": 54
+      "stale_days": 30
     },
     "currency_index": {
       "name": "人民币CFETS汇率指数",
       "score": 90,
       "label": "偏强",
-      "value": 105.68,
-      "date": "2026-12-04",
+      "value": 105.92,
+      "date": "2026-12-11",
       "source": "中国外汇交易中心",
       "line": 4,
       "weight": 0.05,
@@ -292,8 +292,8 @@
       "name": "中国AI模型海外调用份额",
       "score": 100,
       "label": "领先",
-      "value": 47.3,
-      "date": "2026-12-08",
+      "value": 46.0,
+      "date": "2026-12-15",
       "source": "OpenRouter",
       "line": 4,
       "weight": 0.06,
@@ -312,7 +312,7 @@
       "weight": 0.04,
       "auto": false,
       "stale": true,
-      "stale_days": 115
+      "stale_days": 122
     }
   }
 }
